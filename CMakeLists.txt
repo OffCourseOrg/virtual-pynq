@@ -16,5 +16,3 @@ project(virtual-pynq)
 add_subdirectory(dependencies)
 add_subdirectory(src)
 
-# Link to the actual SDL3 library.
-target_link_libraries(vpynq PRIVATE SDL3::SDL3)
