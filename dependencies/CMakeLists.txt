@@ -11,5 +11,8 @@ FetchContent_Declare(
   URL_HASH  MD5=e190316ff34f87a80dd6f030915b0e97
 )
 
-add_subdirectory(SDL3)
-add_subdirectory(SDL3_image)
+message(STATUS "Fetching SDL3...")
+FetchContent_MakeAvailable(SDL3)
+
+message(STATUS "Fetching SDL3_image...")
+FetchContent_MakeAvailable(SDL3_image)

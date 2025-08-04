@@ -1,0 +1,3 @@
+list(APPEND VPYNQ_SOURCES
+    ${CMAKE_CURRENT_LIST_DIR}/pynq-z2.c
+)

@@ -1,0 +1,5 @@
+list(APPEND VPYNQ_SOURCES
+    ${CMAKE_CURRENT_LIST_DIR}/sprite.c
+    ${CMAKE_CURRENT_LIST_DIR}/switch.c
+    ${CMAKE_CURRENT_LIST_DIR}/component.c
+)
